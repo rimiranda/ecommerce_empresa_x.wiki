@@ -1,0 +1,1 @@
+Esta página explica o código Checkout
